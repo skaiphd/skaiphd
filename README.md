@@ -56,7 +56,7 @@ I specialize in taking AI products from **concept to production**, translating c
 ![Agentic AI](https://img.shields.io/badge/Agentic_AI-Multi--Agent_Systems-0891B2?style=for-the-badge)
 
 ![Experience](https://img.shields.io/badge/Experience-15%2B_Years-0F766E?style=for-the-badge)
-![Research](https://img.shields.io/badge/Research-16_Publications-F59E0B?style=for-the-badge)
+![Research](https://img.shields.io/badge/Research-41_Publications-F59E0B?style=for-the-badge)
 ![Citations](https://img.shields.io/badge/Google_Scholar-150%2B_Citations-16A34A?style=for-the-badge)
 
 </div>
