@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Hi, I'm Dr. Sanjay Kumar 👋
+# Hi, I'm Dr. Sanjay Nakharu Prasad Kumar 👋
 
 ### AI Product Leader | Generative AI | Agentic AI | Data Science & Machine Learning
 
